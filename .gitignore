@@ -1,0 +1,16 @@
+# Dependencias
+vendor/
+node_modules/
+
+# Credenciales y configuración local
+.env
+*.log
+
+# Archivos subidos por usuarios
+uploads/
+
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
